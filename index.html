@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Age Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Age Calculator</h1>
+    <p class="subtitle">Enter your birth date to calculate your exact age.</p>
+
+    <label for="birthDate" class="sr-only">Birth date</label>
+    <input type="date" id="birthDate" max="">
+    <button id="calculateBtn" type="button">Calculate Age</button>
+
+    <div id="result" class="result" aria-live="polite"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
